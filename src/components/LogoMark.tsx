@@ -41,7 +41,7 @@ export default function LogoMark({
         </clipPath>
       </defs>
       <image
-        href="/images/logo-a.png"
+        href="./images/logo-a.png"
         width="1024"
         height="1024"
         clipPath={`url(#${clipId})`}

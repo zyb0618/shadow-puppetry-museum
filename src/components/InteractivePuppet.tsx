@@ -73,7 +73,7 @@ export default function InteractivePuppet({ className = "" }: { className?: stri
         style={{ transformStyle: "preserve-3d" }}
       >
         <img
-          src="/images/hero-puppet.png"
+          src="./images/hero-puppet.png"
           alt="皮影人物"
           draggable={false}
           className="absolute inset-0 h-full w-full object-fill"

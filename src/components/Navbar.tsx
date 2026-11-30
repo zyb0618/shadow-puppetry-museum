@@ -64,7 +64,7 @@ export default function Navbar() {
     >
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
         <button onClick={() => goSection("top")} className="flex shrink-0 items-center gap-2.5">
-          <img src="/images/logo-a.png" alt="光影千年" className="h-9 w-9 object-contain drop-shadow-[0_0_8px_rgba(240,200,120,0.35)]" />
+          <img src="./images/logo-a.png" alt="光影千年" className="h-9 w-9 object-contain drop-shadow-[0_0_8px_rgba(240,200,120,0.35)]" />
           <span className="font-brush gold-text text-xl tracking-[0.25em]">光影千年</span>
         </button>
 

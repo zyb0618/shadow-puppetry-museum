@@ -47,7 +47,7 @@ export default function Performance() {
     <section id="performance" ref={sectionRef} className="relative overflow-hidden py-32 sm:py-40">
       {/* 视差背景 */}
       <div ref={bgRef} className="absolute -inset-y-16 inset-x-0 will-change-transform">
-        <div className="anim-flicker h-full w-full bg-cover bg-center" style={{ backgroundImage: "url(/images/performance.png)" }} />
+        <div className="anim-flicker h-full w-full bg-cover bg-center" style={{ backgroundImage: "url(./images/performance.png)" }} />
       </div>
       <div className="absolute inset-0 bg-[#0d0a08]/58" />
       <div className="absolute inset-0 bg-gradient-to-b from-[#0d0a08] via-transparent to-[#0d0a08]" />

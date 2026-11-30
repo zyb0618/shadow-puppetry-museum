@@ -15,7 +15,7 @@ export const DETAILS: Record<string, DetailEntry> = {
     seal: "冀",
     title: "唐山皮影",
     sub: "冀东 · 滦州影",
-    img: "/images/role-dan.png",
+    img: "./images/role-dan.png",
     paragraphs: [
       "唐山皮影又称「滦州影」「乐亭影」，发源于河北滦州一带，是北方影戏中最负盛名的流派。明万历年间，滦州人黄素志改良影戏腔调，创出独特的「滦州影调」，此后四百年间风行冀东、东北三省。",
       "唐山皮影的影人以驴皮雕镂，身形小巧玲珑，高约尺余，雕工讲究「刀刀见线」——万字、鱼鳞、雪花纹样细如发丝。人物造型取五分侧面，眉眼细长，俊俏灵动，素有「公忠者雕以正貌，奸邪者刻以丑形」的谱式传统。",
@@ -29,7 +29,7 @@ export const DETAILS: Record<string, DetailEntry> = {
     seal: "秦",
     title: "陕西皮影",
     sub: "关中 · 华县碗碗腔",
-    img: "/images/role-jing.png",
+    img: "./images/role-jing.png",
     paragraphs: [
       "陕西是公认的皮影重要发源地之一。关中皮影以华县、华阴为中心，造型承袭汉唐石刻与壁画遗风，人物古拙大气、轮廓方硬，透出一股黄土高原的苍劲。",
       "陕西皮影的声腔极为丰富：华县碗碗腔缠绵细腻，因击节小铜碗得名；华阴老腔则苍凉激越，一人主唱、众人帮腔，檀板拍案、长凳作鼓，被誉为「黄土高坡上最早的摇滚」。二〇一六年老腔登上春晚，一鸣惊人。",
@@ -43,7 +43,7 @@ export const DETAILS: Record<string, DetailEntry> = {
     seal: "鄂",
     title: "湖北皮影",
     sub: "江汉 · 沔阳影子",
-    img: "/images/role-warrior.png",
+    img: "./images/role-warrior.png",
     paragraphs: [
       "湖北皮影以沔阳（今仙桃）为中心，流布江汉平原。其影人高大，近乎真人比例，头大身长、轮廓饱满，与北方影戏的纤巧恰成对照，人称「门神谱系」，远看如年画中走出的神将。",
       "沔阳皮影唱「渔鼓腔」「筒子腔」，唱腔明快活泼，道白里带着浓重的江汉方言，诙谐生动。渔鼓筒一抱、云板一敲，一人可兼唱生旦净丑数角。",
@@ -57,7 +57,7 @@ export const DETAILS: Record<string, DetailEntry> = {
     seal: "蜀",
     title: "四川皮影",
     sub: "成都 · 灯影儿",
-    img: "/images/hero-bg.png",
+    img: "./images/hero-bg.png",
     paragraphs: [
       "四川皮影被川人亲昵地唤作「灯影儿」。清中叶陕西影戏入川，与川剧、蜀锦、年画交融，形成华丽繁复的蜀中一格——脸谱直接取法川剧，盔头珠翠、靠旗翎子，雕镂细密如蜀锦织花。",
       "成都灯影唱川剧昆、高、胡、弹、灯五种声腔，剧目多与川剧同源。影人较大，操纵灵巧，尤以武戏见长：刀枪对打、火彩变脸，幕上光影翻飞，川人谓之「一口叙说千古事，双手对舞百万兵」。",
@@ -71,7 +71,7 @@ export const DETAILS: Record<string, DetailEntry> = {
     seal: "旦",
     title: "旦角 · 水袖流云",
     sub: "行当 · 旦",
-    img: "/images/role-dan.png",
+    img: "./images/role-dan.png",
     paragraphs: [
       "旦角是影戏中的女性角色，讲究「柳叶眉、杏核眼、樱桃小口一点点」。头茬（头部）精雕细琢：凤冠、珠翠、云鬓、花钿，一缕发丝都要以刻刀留出，镂空处透光，幕上观之如点翠流金。",
       "旦分正旦、花旦、武旦、老旦。正旦端庄，青衣素服；花旦娇俏，裙裾飞扬；武旦扎靠持刀，开打时上下翻飞，最考验签手功力。一颦一笑、一回眸一拂袖，皆由三根竹签传神。",
@@ -85,7 +85,7 @@ export const DETAILS: Record<string, DetailEntry> = {
     seal: "武",
     title: "武角 · 金戈铁马",
     sub: "行当 · 武",
-    img: "/images/role-warrior.png",
+    img: "./images/role-warrior.png",
     paragraphs: [
       "武角是影戏里的刀马人物：背扎四面靠旗，手执长枪大刀，盔头高耸、翎子双插。武戏是影戏的重头——《三国》《杨家将》《薛家将》，千军万马都在一方亮子上厮杀。",
       "影人武打的精妙在于「借影造势」：马战以走马灯式的人马组合影人表现，人骑马上、翻腾跳跃；步战则刀枪相击，签手双手各操一将，对打时节奏如鼓点，密不透风。",
@@ -99,7 +99,7 @@ export const DETAILS: Record<string, DetailEntry> = {
     seal: "净",
     title: "净角 · 脸谱斑斓",
     sub: "行当 · 净",
-    img: "/images/role-jing.png",
+    img: "./images/role-jing.png",
     paragraphs: [
       "净角即花脸，是皮影雕工中最繁复的行当。脸谱谱式与戏曲一脉相承：红脸忠勇如关羽，黑脸刚直如包拯，白脸奸诈如曹操，金脸银脸则为神佛妖怪。一望而知忠奸，是影戏最直白的善恶语言。",
       "净角头茬的雕刻极尽巧思：翎子、盔头、髯口（胡须）皆要镂空留线，一具大花脸头茬往往要刻上千刀。透光的纹饰映在白幕上，斑斓如庙堂壁画。",
@@ -113,7 +113,7 @@ export const DETAILS: Record<string, DetailEntry> = {
     seal: "刻",
     title: "雕镂成影 · 工艺详解",
     sub: "八道工序",
-    img: "/images/craft.png",
+    img: "./images/craft.png",
     paragraphs: [
       "一具影人，从一张兽皮到幕上起舞，要走过选皮、制皮、画稿、过稿、镂刻、敷彩、熨平、缀结八道工序，耗时旬月。各地用料不同：北方多用驴皮，取其薄而透光；关中喜牛皮，坚韧厚重；南方亦有羊皮、纸影。",
       "镂刻是灵魂工序。刻刀十余种，刀法纹样有万字、鱼鳞、雪花、松针、梅花等十一路数。匠人讲究「刀口不见刀，线线见功夫」——阳刻留线、阴刻留面，镂空处透光成纹，一具大花脸头茬要刻上千刀。",
@@ -127,7 +127,7 @@ export const DETAILS: Record<string, DetailEntry> = {
     seal: "演",
     title: "幕后乾坤 · 五人忙",
     sub: "表演艺术",
-    img: "/images/performance.png",
+    img: "./images/performance.png",
     paragraphs: [
       "一方白幕唤作「亮子」，幕后一盏油灯（今用电灯），五名艺人便是一台大戏的全部班底：签手操纵影人，前声主唱兼操云板，上档司鼓板，下档拉弦，后槽打锣吹唢呐——俗称「五人忙」。",
       "签手是戏班灵魂。三根竹签，一签主颈后，两签分主双手，十指翻飞之间，影人行走坐卧、厮杀对打。高手操影，能让影人「坐如钟、行如风」，甩袖、捋髯、整冠，纤毫毕现。",

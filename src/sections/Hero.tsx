@@ -32,7 +32,7 @@ export default function Hero() {
       <div ref={bgRef} className="absolute -inset-6 will-change-transform">
         <div
           className="anim-ken-burns anim-flicker h-full w-full bg-cover bg-center"
-          style={{ backgroundImage: "url(/images/hero-bg.png)" }}
+          style={{ backgroundImage: "url(./images/hero-bg.png)" }}
         />
       </div>
       {/* 压暗与渐晕 */}

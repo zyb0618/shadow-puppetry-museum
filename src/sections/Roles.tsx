@@ -5,7 +5,7 @@ import { baiduUrl, useHashRoute } from "@/hooks/useHashRoute";
 
 const ROLES = [
   {
-    img: "/images/role-dan.png",
+    img: "./images/role-dan.png",
     slug: "dan",
     name: "旦",
     sub: "眉眼盈盈 · 水袖流云",
@@ -14,7 +14,7 @@ const ROLES = [
     baidu: "皮影戏旦角",
   },
   {
-    img: "/images/role-warrior.png",
+    img: "./images/role-warrior.png",
     slug: "wu",
     name: "武",
     sub: "靠旗猎猎 · 金戈铁马",
@@ -23,7 +23,7 @@ const ROLES = [
     baidu: "皮影戏武戏",
   },
   {
-    img: "/images/role-jing.png",
+    img: "./images/role-jing.png",
     slug: "jing",
     name: "净",
     sub: "脸谱斑斓 · 忠奸分明",

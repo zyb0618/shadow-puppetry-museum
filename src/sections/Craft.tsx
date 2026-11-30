@@ -29,7 +29,7 @@ export default function Craft() {
               className="corner-frame group relative cursor-pointer overflow-hidden rounded-sm"
             >
               <img
-                src="/images/craft.png"
+                src="./images/craft.png"
                 alt="匠人雕刻皮影"
                 className="aspect-[3/2] w-full object-cover transition-transform duration-1000 ease-out group-hover:scale-105"
               />

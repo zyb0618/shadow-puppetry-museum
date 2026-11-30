@@ -31,7 +31,7 @@ export default function IntroCurtain() {
       }}
     >
       <img
-        src={side === "left" ? "/images/curtain-left.jpg" : "/images/curtain-right.jpg"}
+        src={side === "left" ? "./images/curtain-left.jpg" : "./images/curtain-right.jpg"}
         alt=""
         draggable={false}
         className={`absolute inset-y-0 h-full w-[200%] max-w-none object-cover ${
@@ -79,7 +79,7 @@ export default function IntroCurtain() {
         }}
       >
         <img
-          src="/images/logo-a.png"
+          src="./images/logo-a.png"
           alt=""
           className="anim-rise h-20 w-20 object-contain drop-shadow-[0_0_22px_rgba(240,200,120,0.5)]"
           style={{ animationDelay: "0.4s" }}

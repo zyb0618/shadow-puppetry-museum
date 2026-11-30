@@ -7,7 +7,7 @@ import SectionHeading from "@/components/SectionHeading";
  * 把你的视频文件重命名为 my-video.mp4，放入项目的 public/videos/ 文件夹，
  * 这里就会自动放映。
  */
-const VIDEO_SRC = "/videos/my-video.mp4";
+const VIDEO_SRC = "./videos/my-video.mp4";
 
 export default function VideoShowcase() {
   const [ready, setReady] = useState(false);
@@ -30,8 +30,9 @@ export default function VideoShowcase() {
             {ready && exists ? (
               <video
                 controls
+                playsInline
                 preload="metadata"
-                poster="/images/performance.png"
+                poster="./images/performance.png"
                 className="aspect-video w-full bg-black"
               >
                 <source src={VIDEO_SRC} type="video/mp4" />
@@ -42,7 +43,7 @@ export default function VideoShowcase() {
               <div className="relative flex aspect-video w-full items-center justify-center overflow-hidden">
                 <div
                   className="anim-flicker absolute inset-0 bg-cover bg-center opacity-15"
-                  style={{ backgroundImage: "url(/images/performance.png)" }}
+                  style={{ backgroundImage: "url(./images/performance.png)" }}
                 />
                 <div className="absolute inset-0 bg-[#0d0a08]/55" />
                 <div className="absolute inset-0 bg-gradient-to-b from-[#0d0a08]/70 via-transparent to-[#0d0a08]/70" />
