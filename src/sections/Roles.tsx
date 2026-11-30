@@ -40,15 +40,15 @@ export default function Roles() {
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading index="伍" title="行当百态" sub="生 旦 净 丑 · 一 皮 一 性 情" />
 
-        <div className="grid gap-7 md:grid-cols-3">
+        <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
           {ROLES.map((r, i) => (
             <Reveal key={r.name} delay={i * 150}>
               <article
                 onClick={() => navigate(`detail/${r.slug}`)}
-                className="role-card corner-frame group cursor-pointer overflow-hidden rounded-sm bg-[#14100a]"
+                className="role-card corner-frame group cursor-pointer overflow-hidden rounded-sm bg-[#14100a] transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_16px_40px_rgba(212,162,78,0.16)]"
               >
                 <div className="relative overflow-hidden">
-                  <img src={r.img} alt={`皮影${r.name}角`} className="role-img aspect-square w-full object-cover" />
+                  <img src={r.img} alt={`皮影${r.name}角`} loading="lazy" decoding="async" className="role-img aspect-square w-full object-cover transition-transform duration-700 group-hover:scale-105" />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#14100a] via-transparent to-transparent" />
                   <span className="absolute right-4 top-4">
                     <LogoMark size={40} rounded />

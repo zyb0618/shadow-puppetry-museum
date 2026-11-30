@@ -76,7 +76,7 @@ export default function InteractivePuppet({ className = "" }: { className?: stri
           src="./images/hero-puppet.png"
           alt="皮影人物"
           draggable={false}
-          className="absolute inset-0 h-full w-full object-fill"
+          className="absolute inset-0 h-full w-full object-contain drop-shadow-[0_14px_36px_rgba(240,185,90,0.28)]"
         />
       </div>
 
