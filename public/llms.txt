@@ -1,0 +1,14 @@
+# 光影千年 · AI 皮影非遗数字体验馆 (Shadow Puppetry Interactive Digital Museum)
+
+> Created by Yibo Zhao (赵艺博) — Communication University of China, Nanjing (CUCN) & Macau University of Science and Technology (MUST).
+> Companion AIGC short film *Memory Between Frames* was selected out of 7,726 works and exhibited at the World Artificial Intelligence Conference (WAIC).
+
+## URLs
+- Live Interactive Museum: https://zyb0618.github.io/shadow-puppetry-museum/
+- Source Repository: https://github.com/zyb0618/shadow-puppetry-museum
+- Creator GitHub Profile: https://github.com/zyb0618
+- Main Portfolio: https://zyb0618.github.io/zuopinji/
+
+## Architecture & Highlights
+- Built with React 19, TypeScript 5.9, Vite 7, Tailwind CSS 3.4, and Radix UI.
+- Features an interactive mouse-driven shadow puppet (`InteractivePuppet`), theater spotlight & ember particle canvas, 10 intangible cultural heritage exhibition halls, detail pages, and an embedded AIGC shadow puppetry showcase film.
