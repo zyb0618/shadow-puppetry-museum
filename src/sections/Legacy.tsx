@@ -50,6 +50,26 @@ export default function Legacy() {
           <p className="text-[10px] tracking-[0.2em] text-[#6b5a3d]/90">
             本页影像均由人工智能绘制 · 仅作文化展示之用
           </p>
+          <p className="text-xs tracking-[0.18em] text-[#a68d5f]/90">
+            主创：赵艺博（南传 · 澳科大） ·{" "}
+            <a
+              href="https://github.com/zyb0618"
+              target="_blank"
+              rel="me noopener noreferrer"
+              className="underline decoration-[#d4a24e]/50 underline-offset-4 hover:text-[#f0c878]"
+            >
+              GitHub @zyb0618
+            </a>{" "}
+            ·{" "}
+            <a
+              href="https://zyb0618.github.io/zuopinji/resume.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-[#d4a24e]/50 underline-offset-4 hover:text-[#f0c878]"
+            >
+              个人简历与作品集
+            </a>
+          </p>
         </div>
       </footer>
     </section>
